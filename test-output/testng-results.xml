@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[Payment method selected]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2026-03-20T14:20:31 IST" name="Failed suite [Default suite]" finished-at="2026-03-20T14:21:37 IST" duration-ms="66499">
+    <groups>
+    </groups>
+    <test started-at="2026-03-20T14:20:31 IST" name="Default test(failed)" finished-at="2026-03-20T14:21:37 IST" duration-ms="66499">
+      <class name="packagename.AmazonProject.Testcase12_VerifyPaymentOptions">
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:packagename.AmazonProject.Testcase12_VerifyPaymentOptions@5e0e82ae]" started-at="2026-03-20T14:20:32 IST" name="launchBrowser" finished-at="2026-03-20T14:20:36 IST" duration-ms="4030" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method signature="verifyAllPaymentMethodsSelectable(java.lang.String,java.lang.String)[pri:0, instance:packagename.AmazonProject.Testcase12_VerifyPaymentOptions@5e0e82ae]" started-at="2026-03-20T14:20:36 IST" name="verifyAllPaymentMethodsSelectable" data-provider="logindetails" finished-at="2026-03-20T14:21:35 IST" duration-ms="58416" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[9550361163]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[swetha@123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[Payment method selected]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- verifyAllPaymentMethodsSelectable -->
+        <test-method is-config="true" signature="quitBrowser()[pri:0, instance:packagename.AmazonProject.Testcase12_VerifyPaymentOptions@5e0e82ae]" started-at="2026-03-20T14:21:35 IST" name="quitBrowser" finished-at="2026-03-20T14:21:37 IST" duration-ms="2515" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quitBrowser -->
+      </class> <!-- packagename.AmazonProject.Testcase12_VerifyPaymentOptions -->
+    </test> <!-- Default test(failed) -->
+  </suite> <!-- Failed suite [Default suite] -->
+</testng-results>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [SystemTestcases]" guice-stage="DEVELOPMENT" verbose="0">
+  <test thread-count="5" name="systemtestcases(failed)" verbose="0">
+    <classes>
+      <class name="packagename.AmazonProject.Testcase1_Homepage">
+        <methods>
+          <include name="Homepage"/>
+          <include name="launchBrowser"/>
+          <include name="quitBrowser"/>
+        </methods>
+      </class> <!-- packagename.AmazonProject.Testcase1_Homepage -->
+      <class name="packagename.AmazonProject.Testcase3_SearchProduct">
+        <methods>
+          <include name="launchBrowser"/>
+          <include name="quitBrowser"/>
+          <include name="searchproduct"/>
+        </methods>
+      </class> <!-- packagename.AmazonProject.Testcase3_SearchProduct -->
+    </classes>
+  </test> <!-- systemtestcases(failed) -->
+</suite> <!-- Failed suite [SystemTestcases] -->

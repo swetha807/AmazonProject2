@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-07T20:24:16 IST" name="SystemTestcases" finished-at="2026-02-07T20:25:42 IST" duration-ms="85836">
+    <groups>
+    </groups>
+    <test started-at="2026-02-07T20:24:16 IST" name="systemtestcases" finished-at="2026-02-07T20:25:42 IST" duration-ms="85836">
+      <class name="packagename.AmazonProject.Testcase1_Homepage">
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:packagename.AmazonProject.Testcase1_Homepage@188715b5]" started-at="2026-02-07T20:24:16 IST" name="launchBrowser" finished-at="2026-02-07T20:24:21 IST" duration-ms="5278" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method signature="Homepage()[pri:0, instance:packagename.AmazonProject.Testcase1_Homepage@188715b5]" started-at="2026-02-07T20:24:21 IST" name="Homepage" finished-at="2026-02-07T20:24:27 IST" duration-ms="5982" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Homepage -->
+        <test-method is-config="true" signature="quitBrowser()[pri:0, instance:packagename.AmazonProject.Testcase1_Homepage@188715b5]" started-at="2026-02-07T20:24:27 IST" name="quitBrowser" finished-at="2026-02-07T20:24:28 IST" duration-ms="541" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quitBrowser -->
+      </class> <!-- packagename.AmazonProject.Testcase1_Homepage -->
+      <class name="packagename.AmazonProject.Testcase2_Login_Amazon">
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:packagename.AmazonProject.Testcase2_Login_Amazon@6b927fb]" started-at="2026-02-07T20:24:28 IST" name="launchBrowser" finished-at="2026-02-07T20:24:32 IST" duration-ms="3700" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method signature="withValidCredentials()[pri:0, instance:packagename.AmazonProject.Testcase2_Login_Amazon@6b927fb]" started-at="2026-02-07T20:24:32 IST" name="withValidCredentials" finished-at="2026-02-07T20:24:57 IST" duration-ms="25614" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- withValidCredentials -->
+        <test-method is-config="true" signature="quitBrowser()[pri:0, instance:packagename.AmazonProject.Testcase2_Login_Amazon@6b927fb]" started-at="2026-02-07T20:24:57 IST" name="quitBrowser" finished-at="2026-02-07T20:24:58 IST" duration-ms="786" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quitBrowser -->
+      </class> <!-- packagename.AmazonProject.Testcase2_Login_Amazon -->
+      <class name="packagename.AmazonProject.Testcase3_SearchProduct">
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:packagename.AmazonProject.Testcase3_SearchProduct@3e58a80e]" started-at="2026-02-07T20:24:58 IST" name="launchBrowser" finished-at="2026-02-07T20:25:02 IST" duration-ms="3983" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method signature="searchproduct()[pri:0, instance:packagename.AmazonProject.Testcase3_SearchProduct@3e58a80e]" started-at="2026-02-07T20:25:02 IST" name="searchproduct" finished-at="2026-02-07T20:25:39 IST" duration-ms="36658" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchproduct -->
+        <test-method is-config="true" signature="quitBrowser()[pri:0, instance:packagename.AmazonProject.Testcase3_SearchProduct@3e58a80e]" started-at="2026-02-07T20:25:39 IST" name="quitBrowser" finished-at="2026-02-07T20:25:42 IST" duration-ms="3199" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quitBrowser -->
+      </class> <!-- packagename.AmazonProject.Testcase3_SearchProduct -->
+    </test> <!-- systemtestcases -->
+  </suite> <!-- SystemTestcases -->
+</testng-results>

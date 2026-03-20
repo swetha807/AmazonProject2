@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Failed suite [Failed suite [Suite]]]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test(failed)(failed)(failed)">
+    <classes>
+      <class name="packagename.AmazonProject.Testcase10_VerifyUpdateAndRemoveFromCart">
+        <methods>
+          <include name="VerifyUpdateAndRemoveFromCart" invocation-numbers="0"/>
+          <include name="launchBrowser"/>
+          <include name="quitBrowser"/>
+        </methods>
+      </class> <!-- packagename.AmazonProject.Testcase10_VerifyUpdateAndRemoveFromCart -->
+      <class name="packagename.AmazonProject.Testcase12_VerifyPaymentOptions">
+        <methods>
+          <include name="launchBrowser"/>
+          <include name="verifyAllPaymentMethodsSelectable" invocation-numbers="0"/>
+          <include name="quitBrowser"/>
+        </methods>
+      </class> <!-- packagename.AmazonProject.Testcase12_VerifyPaymentOptions -->
+    </classes>
+  </test> <!-- Test(failed)(failed)(failed) -->
+</suite> <!-- Failed suite [Failed suite [Failed suite [Suite]]] -->
