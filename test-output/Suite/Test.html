@@ -55,11 +55,11 @@ function toggleAllBoxes() {
 <body>
 <h2 align='center'>Test</h2><table border='1' align="center">
 <tr>
-<td>Tests passed/Failed/Skipped:</td><td>13/2/0</td>
+<td>Tests passed/Failed/Skipped:</td><td>15/0/0</td>
 </tr><tr>
-<td>Started on:</td><td>Fri Mar 20 13:47:38 IST 2026</td>
+<td>Started on:</td><td>Wed Mar 25 02:13:03 IST 2026</td>
 </tr>
-<tr><td>Total time:</td><td>574 seconds (574114 ms)</td>
+<tr><td>Total time:</td><td>564 seconds (564628 ms)</td>
 </tr><tr>
 <td>Included groups:</td><td></td>
 </tr><tr>
@@ -67,189 +67,6 @@ function toggleAllBoxes() {
 </tr>
 </table><p/>
 <small><i>(Hover the method name to see the test class name)</i></small><p/>
-<table width='100%' border='1' class='invocation-failed'>
-<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
-<tr><td><b>Test method</b></td>
-<td><b>Attribute(s)</b></td>
-<td width="30%"><b>Exception</b></td>
-<td width="10%"><b>Time (seconds)</b></td>
-<td><b>Instance</b></td>
-</tr>
-<tr>
-<td title='packagename.AmazonProject.Testcase10_VerifyUpdateAndRemoveFromCart.VerifyUpdateAndRemoveFromCart()'><b>VerifyUpdateAndRemoveFromCart</b><br>Test class: packagename.AmazonProject.Testcase10_VerifyUpdateAndRemoveFromCart<br>Parameters: 9550361163, swetha@123<br/>
-<a href="#Output-359713488" onClick='toggleBox("Output-359713488", this, "Show output", "Hide output");'>Show output</a>
-
-<a href="#Output-359713488" onClick="toggleAllBoxes();">Show all outputs</a>
-<div class='log' id="Output-359713488">
-Product added to cart<br/>
-Quantity increased<br/>
-</div>
-</td>
-<td><div><pre>org.openqa.selenium.StaleElementReferenceException: stale element reference: stale element not found in the current frame
-  (Session info: chrome=146.0.7680.81)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
-Build info: version: &apos;4.38.0&apos;, revision: &apos;6b412e825c*&apos;
-System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.6&apos;
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [bfb054fffb1f07df6a5bc46ff6cabc60, clickElement {id=f.74B23F09014CA568E1556F82E6495A21.d.DA13B442A68DD6B26EDC47379C5EB401.e.473}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.81, chrome: {chromedriverVersion: 146.0.7680.153 (85fd829a1b2..., userDataDir: C:\Users\Dell\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62078}, goog:processID: 6096, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62078/devtoo..., se:cdpVersion: 146.0.7680.81, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Element: [[ChromeDriver: chrome on windows (bfb054fffb1f07df6a5bc46ff6cabc60)] -&gt; xpath: //span[@class=&apos;a-icon a-icon-small-remove&apos;]]
-Session ID: bfb054fffb1f07df6a5bc46ff6cabc60
-	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
-	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
-	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
-	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
-	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
-	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
-	at jdk.proxy2/jdk.proxy2.$Proxy13.click(Unknown Source)
-	at packagename.AmazonProject.CartPage.decreaseQuantity(CartPage.java:49)
-	at packagename.AmazonProject.Testcase10_VerifyUpdateAndRemoveFromCart.VerifyUpdateAndRemoveFromCart(Testcase10_VerifyUpdateAndRemoveFromCart.java:53)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace359713488", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace359713488'><pre>org.openqa.selenium.StaleElementReferenceException: stale element reference: stale element not found in the current frame
-  (Session info: chrome=146.0.7680.81)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
-Build info: version: &apos;4.38.0&apos;, revision: &apos;6b412e825c*&apos;
-System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.6&apos;
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [bfb054fffb1f07df6a5bc46ff6cabc60, clickElement {id=f.74B23F09014CA568E1556F82E6495A21.d.DA13B442A68DD6B26EDC47379C5EB401.e.473}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.81, chrome: {chromedriverVersion: 146.0.7680.153 (85fd829a1b2..., userDataDir: C:\Users\Dell\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62078}, goog:processID: 6096, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62078/devtoo..., se:cdpVersion: 146.0.7680.81, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Element: [[ChromeDriver: chrome on windows (bfb054fffb1f07df6a5bc46ff6cabc60)] -&gt; xpath: //span[@class=&apos;a-icon a-icon-small-remove&apos;]]
-Session ID: bfb054fffb1f07df6a5bc46ff6cabc60
-	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
-	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
-	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
-	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
-	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
-	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
-	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
-	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
-	at jdk.proxy2/jdk.proxy2.$Proxy13.click(Unknown Source)
-	at packagename.AmazonProject.CartPage.decreaseQuantity(CartPage.java:49)
-	at packagename.AmazonProject.Testcase10_VerifyUpdateAndRemoveFromCart.VerifyUpdateAndRemoveFromCart(Testcase10_VerifyUpdateAndRemoveFromCart.java:53)
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-	at org.testng.TestRunner.privateRun(TestRunner.java:741)
-	at org.testng.TestRunner.run(TestRunner.java:616)
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
-	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
-	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
-	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
-	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
-	at org.testng.TestNG.runSuites(TestNG.java:1112)
-	at org.testng.TestNG.run(TestNG.java:1079)
-	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-</pre></div></td>
-<td>52</td>
-<td>packagename.AmazonProject.Testcase10_VerifyUpdateAndRemoveFromCart@1c1bbc4e</td></tr>
-<tr>
-<td title='packagename.AmazonProject.Testcase12_VerifyPaymentOptions.verifyAllPaymentMethodsSelectable()'><b>verifyAllPaymentMethodsSelectable</b><br>Test class: packagename.AmazonProject.Testcase12_VerifyPaymentOptions<br>Parameters: 9550361163, swetha@123</td>
-<td><div><pre>org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element &lt;span class=&quot;a-button-inner&quot;&gt;...&lt;/span&gt; is not clickable at point (131, 506). Other element would receive the click: &lt;div class=&quot;a-column a-span12 a-spacing-base&quot;&gt;...&lt;/div&gt;
-  (Session info: chrome=146.0.7680.81)
-Build info: version: &apos;4.38.0&apos;, revision: &apos;6b412e825c*&apos;
-System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.6&apos;
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [3a646b7d0331328565779096957a28bb, clickElement {id=f.49CF29048EA130DA11A10E2363707E9E.d.F8889913146C242C87C2CB88A049E827.e.696}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.81, chrome: {chromedriverVersion: 146.0.7680.153 (85fd829a1b2..., userDataDir: C:\Users\Dell\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62357}, goog:processID: 14852, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62357/devtoo..., se:cdpVersion: 146.0.7680.81, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Element: [[ChromeDriver: chrome on windows (3a646b7d0331328565779096957a28bb)] -&gt; xpath: (//span[@class=&apos;a-button-inner&apos;])[6]]
-Session ID: 3a646b7d0331328565779096957a28bb
-	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
-	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
-	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
-	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
-	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
-	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
-	at jdk.proxy2/jdk.proxy2.$Proxy13.click(Unknown Source)
-	at packagename.AmazonProject.PaymentPage.clickUseThisPayment(PaymentPage.java:105)
-	at packagename.AmazonProject.Testcase12_VerifyPaymentOptions.verifyAllPaymentMethodsSelectable(Testcase12_VerifyPaymentOptions.java:64)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1095666481", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1095666481'><pre>org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element &lt;span class=&quot;a-button-inner&quot;&gt;...&lt;/span&gt; is not clickable at point (131, 506). Other element would receive the click: &lt;div class=&quot;a-column a-span12 a-spacing-base&quot;&gt;...&lt;/div&gt;
-  (Session info: chrome=146.0.7680.81)
-Build info: version: &apos;4.38.0&apos;, revision: &apos;6b412e825c*&apos;
-System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.6&apos;
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [3a646b7d0331328565779096957a28bb, clickElement {id=f.49CF29048EA130DA11A10E2363707E9E.d.F8889913146C242C87C2CB88A049E827.e.696}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.81, chrome: {chromedriverVersion: 146.0.7680.153 (85fd829a1b2..., userDataDir: C:\Users\Dell\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62357}, goog:processID: 14852, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62357/devtoo..., se:cdpVersion: 146.0.7680.81, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Element: [[ChromeDriver: chrome on windows (3a646b7d0331328565779096957a28bb)] -&gt; xpath: (//span[@class=&apos;a-button-inner&apos;])[6]]
-Session ID: 3a646b7d0331328565779096957a28bb
-	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
-	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
-	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
-	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
-	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
-	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
-	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
-	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
-	at jdk.proxy2/jdk.proxy2.$Proxy13.click(Unknown Source)
-	at packagename.AmazonProject.PaymentPage.clickUseThisPayment(PaymentPage.java:105)
-	at packagename.AmazonProject.Testcase12_VerifyPaymentOptions.verifyAllPaymentMethodsSelectable(Testcase12_VerifyPaymentOptions.java:64)
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-	at org.testng.TestRunner.privateRun(TestRunner.java:741)
-	at org.testng.TestRunner.run(TestRunner.java:616)
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
-	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
-	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
-	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
-	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
-	at org.testng.TestNG.runSuites(TestNG.java:1112)
-	at org.testng.TestNG.run(TestNG.java:1079)
-	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-</pre></div></td>
-<td>77</td>
-<td>packagename.AmazonProject.Testcase12_VerifyPaymentOptions@fbd1f6</td></tr>
-</table><p>
 <table width='100%' border='1' class='invocation-passed'>
 <tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
 <tr><td><b>Test method</b></td>
@@ -259,172 +76,213 @@ Session ID: 3a646b7d0331328565779096957a28bb
 <td><b>Instance</b></td>
 </tr>
 <tr>
-<td title='packagename.AmazonProject.Testcase3_Login_invalidcredentials.withInValidCredentials()'><b>withInValidCredentials</b><br>Test class: packagename.AmazonProject.Testcase3_Login_invalidcredentials<br>Parameters: 9550361163, swewth<br/>
-<a href="#Output-634991000" onClick='toggleBox("Output-634991000", this, "Show output", "Hide output");'>Show output</a>
+<td title='packagename.AmazonProject.Testcase5_SearchingProduct.SearchingProduct()'><b>SearchingProduct</b><br>Test class: packagename.AmazonProject.Testcase5_SearchingProduct<br>Parameters: 9550361163, swetha@123<br/>
+<a href="#Output-1518868172" onClick='toggleBox("Output-1518868172", this, "Show output", "Hide output");'>Show output</a>
 
-<a href="#Output-634991000" onClick="toggleAllBoxes();">Show all outputs</a>
-<div class='log' id="Output-634991000">
-Clicking Sign In<br/>
-Entering valid mobile/email: 9550361163<br/>
-Clicking Continue<br/>
-Entering invalid password<br/>
-Login failed as expected with invalid credentials<br/>
+<a href="#Output-1518868172" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1518868172">
+Search for 'shoe' successful,<br/>
+Testcase is pass<br/>
 </div>
 </td>
 <td></td>
 <td>17</td>
-<td>packagename.AmazonProject.Testcase3_Login_invalidcredentials@302552ec</td></tr>
+<td>packagename.AmazonProject.Testcase5_SearchingProduct@24269709</td></tr>
 <tr>
-<td title='packagename.AmazonProject.Testcase6_SearchingProduct_withFilters.SearchingProduct_withFilters()'><b>SearchingProduct_withFilters</b><br>Test class: packagename.AmazonProject.Testcase6_SearchingProduct_withFilters<br>Parameters: 9550361163, swetha@123<br/>
-<a href="#Output-947437179" onClick='toggleBox("Output-947437179", this, "Show output", "Hide output");'>Show output</a>
+<td title='packagename.AmazonProject.Testcase13_VerifyOrderwithCouponcode.verifyuserapplycouponcode()'><b>verifyuserapplycouponcode</b><br>Test class: packagename.AmazonProject.Testcase13_VerifyOrderwithCouponcode<br>Parameters: 9550361163, swetha@123<br/>
+<a href="#Output-2006081398" onClick='toggleBox("Output-2006081398", this, "Show output", "Hide output");'>Show output</a>
 
-<a href="#Output-947437179" onClick="toggleAllBoxes();">Show all outputs</a>
-<div class='log' id="Output-947437179">
-filters working correctly<br/>
+<a href="#Output-2006081398" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-2006081398">
+Coupon applied successfully<br/>
+Testcase is pass<br/>
 </div>
 </td>
 <td></td>
-<td>26</td>
-<td>packagename.AmazonProject.Testcase6_SearchingProduct_withFilters@2cd76f31</td></tr>
+<td>84</td>
+<td>packagename.AmazonProject.Testcase13_VerifyOrderwithCouponcode@45c7e403</td></tr>
 <tr>
-<td title='packagename.AmazonProject.Testcase1_NewUserRegister.register()'><b>register</b><br>Test class: packagename.AmazonProject.Testcase1_NewUserRegister<br>Parameters: swetha, swetha@123<br/>
-<a href="#Output-2092450685" onClick='toggleBox("Output-2092450685", this, "Show output", "Hide output");'>Show output</a>
+<td title='packagename.AmazonProject.Testcase14_RatingLastOderProduct2.ratingLastOderedProduct()'><b>ratingLastOderedProduct</b><br>Test class: packagename.AmazonProject.Testcase14_RatingLastOderProduct2<br>Parameters: 9550361163, swetha@123<br/>
+<a href="#Output-573495946" onClick='toggleBox("Output-573495946", this, "Show output", "Hide output");'>Show output</a>
 
-<a href="#Output-2092450685" onClick="toggleAllBoxes();">Show all outputs</a>
-<div class='log' id="Output-2092450685">
-User successfully navigated to Sign In page<br/>
-Testcase1_NewUserRegister executed successfully<br/>
+<a href="#Output-573495946" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-573495946">
+Testcase is pass<br/>
 </div>
 </td>
 <td></td>
-<td>8</td>
-<td>packagename.AmazonProject.Testcase1_NewUserRegister@45752059</td></tr>
-<tr>
-<td title='packagename.AmazonProject.Testcase14_RatingLastOderProduct.ratingLastOderedProduct()'><b>ratingLastOderedProduct</b><br>Test class: packagename.AmazonProject.Testcase14_RatingLastOderProduct<br>Parameters: 9550361163, swetha@123<br/>
-<a href="#Output-415297573" onClick='toggleBox("Output-415297573", this, "Show output", "Hide output");'>Show output</a>
-
-<a href="#Output-415297573" onClick="toggleAllBoxes();">Show all outputs</a>
-<div class='log' id="Output-415297573">
-im able to click on productreview<br/>
-</div>
-</td>
-<td></td>
-<td>20</td>
-<td>packagename.AmazonProject.Testcase14_RatingLastOderProduct@5dda768f</td></tr>
-<tr>
-<td title='packagename.AmazonProject.Testcase4_Edit_Profile.Edit_Profile()'><b>Edit_Profile</b><br>Test class: packagename.AmazonProject.Testcase4_Edit_Profile<br>Parameters: 9550361163, swetha@123<br/>
-<a href="#Output-1117747481" onClick='toggleBox("Output-1117747481", this, "Show output", "Hide output");'>Show output</a>
-
-<a href="#Output-1117747481" onClick="toggleAllBoxes();">Show all outputs</a>
-<div class='log' id="Output-1117747481">
-Successfully edited profile name<br/>
-</div>
-</td>
-<td></td>
-<td>15</td>
-<td>packagename.AmazonProject.Testcase4_Edit_Profile@3d285d7e</td></tr>
-<tr>
-<td title='packagename.AmazonProject.Testcase11_ValidateCompleteCheckoutProcess.ValidateCheckoutProcess()'><b>ValidateCheckoutProcess</b><br>Test class: packagename.AmazonProject.Testcase11_ValidateCompleteCheckoutProcess<br>Parameters: 9550361163, swetha@123<br/>
-<a href="#Output-1905209480" onClick='toggleBox("Output-1905209480", this, "Show output", "Hide output");'>Show output</a>
-
-<a href="#Output-1905209480" onClick="toggleAllBoxes();">Show all outputs</a>
-<div class='log' id="Output-1905209480">
-Test Completed Successfully<br/>
-</div>
-</td>
-<td></td>
-<td>65</td>
-<td>packagename.AmazonProject.Testcase11_ValidateCompleteCheckoutProcess@55fe41ea</td></tr>
+<td>27</td>
+<td>packagename.AmazonProject.Testcase14_RatingLastOderProduct2@2925bf5b</td></tr>
 <tr>
 <td title='packagename.AmazonProject.Testcase15_CartWithoutLogin.reachCartWithoutLogin()'><b>reachCartWithoutLogin</b><br>Test class: packagename.AmazonProject.Testcase15_CartWithoutLogin<br/>
-<a href="#Output-887438338" onClick='toggleBox("Output-887438338", this, "Show output", "Hide output");'>Show output</a>
+<a href="#Output-1940982133" onClick='toggleBox("Output-1940982133", this, "Show output", "Hide output");'>Show output</a>
 
-<a href="#Output-887438338" onClick="toggleAllBoxes();">Show all outputs</a>
-<div class='log' id="Output-887438338">
+<a href="#Output-1940982133" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1940982133">
 Product added to cart successfully<br/>
  Cart page reached successfully without login<br/>
+Testcase is pass<br/>
 </div>
 </td>
 <td></td>
-<td>23</td>
-<td>packagename.AmazonProject.Testcase15_CartWithoutLogin@7a8c8dcf</td></tr>
+<td>19</td>
+<td>packagename.AmazonProject.Testcase15_CartWithoutLogin@710f4dc7</td></tr>
 <tr>
-<td title='packagename.AmazonProject.Testcase9_VerifyAddtoCart.VerifyAddtoCart()'><b>VerifyAddtoCart</b><br>Test class: packagename.AmazonProject.Testcase9_VerifyAddtoCart<br>Parameters: 9550361163, swetha@123<br/>
-<a href="#Output-747343328" onClick='toggleBox("Output-747343328", this, "Show output", "Hide output");'>Show output</a>
+<td title='packagename.AmazonProject.Testcase8_SortingProducts.SortingProducts()'><b>SortingProducts</b><br>Test class: packagename.AmazonProject.Testcase8_SortingProducts<br>Parameters: 9550361163, swetha@123<br/>
+<a href="#Output-1604271704" onClick='toggleBox("Output-1604271704", this, "Show output", "Hide output");'>Show output</a>
 
-<a href="#Output-747343328" onClick="toggleAllBoxes();">Show all outputs</a>
-<div class='log' id="Output-747343328">
-Product added to cart successfully<br/>
+<a href="#Output-1604271704" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1604271704">
+Products are sorted by price from Low to High successfully<br/>
+Testcase is pass<br/>
 </div>
 </td>
 <td></td>
-<td>50</td>
-<td>packagename.AmazonProject.Testcase9_VerifyAddtoCart@ba2f4ec</td></tr>
+<td>18</td>
+<td>packagename.AmazonProject.Testcase8_SortingProducts@3a52dba3</td></tr>
+<tr>
+<td title='packagename.AmazonProject.Testcase1_NewUserRegister.register()'><b>register</b><br>Test class: packagename.AmazonProject.Testcase1_NewUserRegister<br>Parameters: swetha, dhriti@1234<br/>
+<a href="#Output-165137662" onClick='toggleBox("Output-165137662", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-165137662" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-165137662">
+User successfully navigated to Sign In page<br/>
+Testcase1_NewUserRegister executed successfully<br/>
+Testcase is pass<br/>
+</div>
+</td>
+<td></td>
+<td>14</td>
+<td>packagename.AmazonProject.Testcase1_NewUserRegister@2d1ef81a</td></tr>
+<tr>
+<td title='packagename.AmazonProject.Testcase12_VerifyPaymentOptions.verifyAllPaymentMethodsSelectable()'><b>verifyAllPaymentMethodsSelectable</b><br>Test class: packagename.AmazonProject.Testcase12_VerifyPaymentOptions<br>Parameters: 9550361163, swetha@123<br/>
+<a href="#Output-681200528" onClick='toggleBox("Output-681200528", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-681200528" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-681200528">
+Payment method selected<br/>
+Testcase is pass<br/>
+</div>
+</td>
+<td></td>
+<td>56</td>
+<td>packagename.AmazonProject.Testcase12_VerifyPaymentOptions@b3ca52e</td></tr>
 <tr>
 <td title='packagename.AmazonProject.Testcase2_Login_Amazon.withValidCredentials()'><b>withValidCredentials</b><br>Test class: packagename.AmazonProject.Testcase2_Login_Amazon<br>Parameters: 9550361163, swetha@123<br/>
-<a href="#Output-794940817" onClick='toggleBox("Output-794940817", this, "Show output", "Hide output");'>Show output</a>
+<a href="#Output-2044272973" onClick='toggleBox("Output-2044272973", this, "Show output", "Hide output");'>Show output</a>
 
-<a href="#Output-794940817" onClick="toggleAllBoxes();">Show all outputs</a>
-<div class='log' id="Output-794940817">
+<a href="#Output-2044272973" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-2044272973">
 Sign In page opened successfully<br/>
 Entering username/email<br/>
 Clicking Continue button<br/>
 Entering password<br/>
 Clicking Sign In button<br/>
 User logged in successfully<br/>
+Testcase is pass<br/>
 </div>
 </td>
 <td></td>
-<td>10</td>
-<td>packagename.AmazonProject.Testcase2_Login_Amazon@26794848</td></tr>
+<td>7</td>
+<td>packagename.AmazonProject.Testcase2_Login_Amazon@1ce24091</td></tr>
 <tr>
-<td title='packagename.AmazonProject.Testcase13_VerifyOrderwithCouponcode.verifyuserapplycouponcode()'><b>verifyuserapplycouponcode</b><br>Test class: packagename.AmazonProject.Testcase13_VerifyOrderwithCouponcode<br>Parameters: 9550361163, swetha@123<br/>
-<a href="#Output-2119255170" onClick='toggleBox("Output-2119255170", this, "Show output", "Hide output");'>Show output</a>
+<td title='packagename.AmazonProject.Testcase10_VerifyUpdateAndRemoveFromCart.VerifyUpdateAndRemoveFromCart()'><b>VerifyUpdateAndRemoveFromCart</b><br>Test class: packagename.AmazonProject.Testcase10_VerifyUpdateAndRemoveFromCart<br>Parameters: 9550361163, swetha@123<br/>
+<a href="#Output-532732340" onClick='toggleBox("Output-532732340", this, "Show output", "Hide output");'>Show output</a>
 
-<a href="#Output-2119255170" onClick="toggleAllBoxes();">Show all outputs</a>
-<div class='log' id="Output-2119255170">
-Coupon applied successfully<br/>
+<a href="#Output-532732340" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-532732340">
+Product added to cart<br/>
+Quantity increased<br/>
+Quantity decreased<br/>
+Item removed from cart<br/>
+Testcase is pass<br/>
 </div>
 </td>
 <td></td>
-<td>87</td>
-<td>packagename.AmazonProject.Testcase13_VerifyOrderwithCouponcode@1ce24091</td></tr>
+<td>42</td>
+<td>packagename.AmazonProject.Testcase10_VerifyUpdateAndRemoveFromCart@752325ad</td></tr>
+<tr>
+<td title='packagename.AmazonProject.Testcase4_Edit_Profile.Edit_Profile()'><b>Edit_Profile</b><br>Test class: packagename.AmazonProject.Testcase4_Edit_Profile<br>Parameters: 9550361163, swetha@123<br/>
+<a href="#Output-1908505175" onClick='toggleBox("Output-1908505175", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1908505175" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1908505175">
+Successfully edited profile name<br/>
+Testcase is pass<br/>
+</div>
+</td>
+<td></td>
+<td>13</td>
+<td>packagename.AmazonProject.Testcase4_Edit_Profile@7a8c8dcf</td></tr>
+<tr>
+<td title='packagename.AmazonProject.Testcase3_Login_invalidcredentials.withInValidCredentials()'><b>withInValidCredentials</b><br>Test class: packagename.AmazonProject.Testcase3_Login_invalidcredentials<br>Parameters: 9550361163, swewth<br/>
+<a href="#Output-1640832113" onClick='toggleBox("Output-1640832113", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1640832113" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1640832113">
+Clicking Sign In<br/>
+Entering valid mobile/email: 9550361163<br/>
+Clicking Continue<br/>
+Entering invalid password<br/>
+Login failed as expected with invalid credentials<br/>
+Testcase is pass<br/>
+</div>
+</td>
+<td></td>
+<td>16</td>
+<td>packagename.AmazonProject.Testcase3_Login_invalidcredentials@5dda768f</td></tr>
+<tr>
+<td title='packagename.AmazonProject.Testcase6_SearchingProduct_withFilters.SearchingProduct_withFilters()'><b>SearchingProduct_withFilters</b><br>Test class: packagename.AmazonProject.Testcase6_SearchingProduct_withFilters<br>Parameters: 9550361163, swetha@123<br/>
+<a href="#Output-28318221" onClick='toggleBox("Output-28318221", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-28318221" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-28318221">
+filters working correctly<br/>
+Testcase is pass<br/>
+</div>
+</td>
+<td></td>
+<td>35</td>
+<td>packagename.AmazonProject.Testcase6_SearchingProduct_withFilters@2aceadd4</td></tr>
 <tr>
 <td title='packagename.AmazonProject.Testcase7_VerifyProductDetailPage.VerifyProductDetailPage()'><b>VerifyProductDetailPage</b><br>Test class: packagename.AmazonProject.Testcase7_VerifyProductDetailPage<br>Parameters: 9550361163, swetha@123<br/>
-<a href="#Output-1740328397" onClick='toggleBox("Output-1740328397", this, "Show output", "Hide output");'>Show output</a>
+<a href="#Output-1710180594" onClick='toggleBox("Output-1710180594", this, "Show output", "Hide output");'>Show output</a>
 
-<a href="#Output-1740328397" onClick="toggleAllBoxes();">Show all outputs</a>
-<div class='log' id="Output-1740328397">
+<a href="#Output-1710180594" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1710180594">
 Product details are displayed correctly on the detail page <br/>
+Testcase is pass<br/>
 </div>
 </td>
 <td></td>
-<td>27</td>
-<td>packagename.AmazonProject.Testcase7_VerifyProductDetailPage@367ffa75</td></tr>
+<td>26</td>
+<td>packagename.AmazonProject.Testcase7_VerifyProductDetailPage@24aed80c</td></tr>
 <tr>
-<td title='packagename.AmazonProject.Testcase5_SearchingProduct.SearchingProduct()'><b>SearchingProduct</b><br>Test class: packagename.AmazonProject.Testcase5_SearchingProduct<br>Parameters: 9550361163, swetha@123<br/>
-<a href="#Output-555864569" onClick='toggleBox("Output-555864569", this, "Show output", "Hide output");'>Show output</a>
+<td title='packagename.AmazonProject.Testcase9_VerifyAddtoCart.VerifyAddtoCart()'><b>VerifyAddtoCart</b><br>Test class: packagename.AmazonProject.Testcase9_VerifyAddtoCart<br>Parameters: 9550361163, swetha@123<br/>
+<a href="#Output-375918615" onClick='toggleBox("Output-375918615", this, "Show output", "Hide output");'>Show output</a>
 
-<a href="#Output-555864569" onClick="toggleAllBoxes();">Show all outputs</a>
-<div class='log' id="Output-555864569">
-Search for 'shoe' successful,<br/>
+<a href="#Output-375918615" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-375918615">
+Product added to cart successfully<br/>
+Testcase is pass<br/>
 </div>
 </td>
 <td></td>
-<td>18</td>
-<td>packagename.AmazonProject.Testcase5_SearchingProduct@40005471</td></tr>
+<td>52</td>
+<td>packagename.AmazonProject.Testcase9_VerifyAddtoCart@2a5c8d3f</td></tr>
 <tr>
-<td title='packagename.AmazonProject.Testcase8_SortingProducts.SortingProducts()'><b>SortingProducts</b><br>Test class: packagename.AmazonProject.Testcase8_SortingProducts<br>Parameters: 9550361163, swetha@123<br/>
-<a href="#Output-1741997197" onClick='toggleBox("Output-1741997197", this, "Show output", "Hide output");'>Show output</a>
+<td title='packagename.AmazonProject.Testcase11_ValidateCompleteCheckoutProcess.ValidateCheckoutProcess()'><b>ValidateCheckoutProcess</b><br>Test class: packagename.AmazonProject.Testcase11_ValidateCompleteCheckoutProcess<br>Parameters: 9550361163, swetha@123<br/>
+<a href="#Output-16705665" onClick='toggleBox("Output-16705665", this, "Show output", "Hide output");'>Show output</a>
 
-<a href="#Output-1741997197" onClick="toggleAllBoxes();">Show all outputs</a>
-<div class='log' id="Output-1741997197">
-Products are sorted by price from Low to High successfully<br/>
+<a href="#Output-16705665" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-16705665">
+Test Completed Successfully<br/>
+Testcase is pass<br/>
 </div>
 </td>
 <td></td>
-<td>14</td>
-<td>packagename.AmazonProject.Testcase8_SortingProducts@49438269</td></tr>
+<td>63</td>
+<td>packagename.AmazonProject.Testcase11_ValidateCompleteCheckoutProcess@279fedbd</td></tr>
 </table><p>
 </body>
 </html>

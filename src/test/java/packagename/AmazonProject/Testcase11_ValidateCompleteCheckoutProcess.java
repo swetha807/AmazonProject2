@@ -2,11 +2,13 @@ package packagename.AmazonProject;
 
 import org.testng.Assert;
 import org.testng.Reporter;
+import org.testng.annotations.Listeners;
 import org.testng.annotations.Test;
 
+import packagename.Listeneres.Listenerlogic2;
 import packagename.Utilities.Dataprovider;
 //11 Validate the entire checkout process, including address selection,payment method selection, and order review.
-
+@Listeners(Listenerlogic2.class)
 public class Testcase11_ValidateCompleteCheckoutProcess extends BaseClass
 {
 

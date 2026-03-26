@@ -16,12 +16,7 @@ public class PaymentPage
 
     WebDriver driver;
     WebDriverWait wait;
-    public PaymentPage(WebDriver driver) 
-    {
-        this.driver = driver;
-        wait = new WebDriverWait(driver, Duration.ofSeconds(10));
-        PageFactory.initElements(driver, this);
-    }
+   
 
     @FindBy(xpath = "//div[@class='a-box-inner']/div")
     WebElement paymentContainer;
@@ -112,6 +107,12 @@ public class PaymentPage
     	wait.until(ExpectedConditions.elementToBeClickable(useThisPaymentButton));
         useThisPaymentButton.click();
         
+    }
+    public PaymentPage(WebDriver driver) 
+    {
+        this.driver = driver;
+        wait = new WebDriverWait(driver, Duration.ofSeconds(10));
+        PageFactory.initElements(driver, this);
     }
 
 }

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite" >
+
+    <test name="ChromeTest">
+        <parameter name="browser" value="chrome"></parameter>
+        <classes>
+            <class name="packagename.AmazonProject.Testcase1_NewUserRegister"/>
+            <class name="packagename.AmazonProject.Testcase2_Login_Amazon"/>
+            <class name="packagename.AmazonProject.Testcase3_Login_invalidcredentials"/>
+            <class name="packagename.AmazonProject.Testcase4_Edit_Profile"/>
+            <class name="packagename.AmazonProject.Testcase5_SearchingProduct"/>
+            <class name="packagename.AmazonProject.Testcase6_SearchingProduct_withFilters"/>
+            <class name="packagename.AmazonProject.Testcase7_VerifyProductDetailPage"/>
+            <class name="packagename.AmazonProject.Testcase8_SortingProducts"/>
+        </classes>
+    </test>
+    <test name="EdgeTest">
+        <parameter name="browser" value="edge"></parameter>
+        <classes>
+            <class name="packagename.AmazonProject.Testcase1_NewUserRegister"/>
+            <class name="packagename.AmazonProject.Testcase2_Login_Amazon"/>
+            <class name="packagename.AmazonProject.Testcase3_Login_invalidcredentials"/>
+            <class name="packagename.AmazonProject.Testcase4_Edit_Profile"/>
+            <class name="packagename.AmazonProject.Testcase5_SearchingProduct"/>
+            <class name="packagename.AmazonProject.Testcase6_SearchingProduct_withFilters"/>
+            <class name="packagename.AmazonProject.Testcase7_VerifyProductDetailPage"/>
+            <class name="packagename.AmazonProject.Testcase8_SortingProducts"/>
+        </classes>
+    </test>
+  <test name="EdgeTest">
+       <parameter name="browser" value="edge"></parameter>
+    <classes>
+     
+      <class name="packagename.AmazonProject.Testcase9_VerifyAddtoCart"/>
+      <class name="packagename.AmazonProject.Testcase10_VerifyUpdateAndRemoveFromCart"/>
+      <class name="packagename.AmazonProject.Testcase11_ValidateCompleteCheckoutProcess"/>
+      <class name="packagename.AmazonProject.Testcase12_VerifyPaymentOptions"/>
+      <class name="packagename.AmazonProject.Testcase13_VerifyOrderwithCouponcode"/>
+      <class name="packagename.AmazonProject.Testcase14_RatingLastOderProduct2"/>
+      <class name="packagename.AmazonProject.Testcase15_CartWithoutLogin"/>
+  
+    </classes>
+  </test> <!-- Test -->
+  <test name="ChromeTest">
+       <parameter name="browser" value="chrome"></parameter>
+    <classes>
+     
+      <class name="packagename.AmazonProject.Testcase9_VerifyAddtoCart"/>
+      <class name="packagename.AmazonProject.Testcase10_VerifyUpdateAndRemoveFromCart"/>
+      <class name="packagename.AmazonProject.Testcase11_ValidateCompleteCheckoutProcess"/>
+      <class name="packagename.AmazonProject.Testcase12_VerifyPaymentOptions"/>
+      <class name="packagename.AmazonProject.Testcase13_VerifyOrderwithCouponcode"/>
+      <class name="packagename.AmazonProject.Testcase14_RatingLastOderProduct2"/>
+      <class name="packagename.AmazonProject.Testcase15_CartWithoutLogin"/>
+  
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

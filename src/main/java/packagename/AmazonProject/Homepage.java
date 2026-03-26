@@ -17,12 +17,7 @@ public class Homepage
 {
 	WebDriver driver;
 	WebDriverWait wait;
-public Homepage(WebDriver driver) 
-{
-	this.driver=driver;
-	PageFactory.initElements(driver, this);
-	this.wait=new WebDriverWait(driver, Duration.ofSeconds(10));
-}
+
 @FindBy(xpath="//span[@class='nav-line-2 ']")
 WebElement accountandlist;
 public void hoverOverAccountandList(WebDriver driver) 
@@ -92,6 +87,48 @@ public void productreviewbutton()
 {
 	productreview.click();
 	
+}
+@FindBy(xpath = "//div[@class='in-context-ryp__form-field--starRating']/span")
+private List<WebElement> starRatings;
+
+@FindBy(xpath= "(//input[@type='submit'])[2]")
+private WebElement submitReview;
+public boolean isRatingAvailable() 
+{
+    return !starRatings.isEmpty();
+}
+
+public void giveStarRating(int rating) 
+{
+    if (rating < 1 || rating > starRatings.size()) 
+    {
+        System.out.println("Invalid rating. Use 1-" + starRatings.size());
+        return;
+    }
+    starRatings.get(rating - 1).click();
+    System.out.println("Selected " + rating + " star(s).");
+}
+public void rateProduct(int rating) {
+    if (!starRatings.isEmpty()) {
+        System.out.println("Rating option available, giving " + rating + " star(s)");
+        productreviewbutton();       // click review button
+        giveStarRating(rating);      // select the star
+        submitReview();              // submit review
+        System.out.println("Review submitted successfully");
+    } else 
+    {
+        System.out.println("Rating not available. Possibly ordered long ago.");
+    }
+}
+public void submitReview() 
+{
+    submitReview.click();
+}
+public Homepage(WebDriver driver) 
+{
+	this.driver=driver;
+	PageFactory.initElements(driver, this);
+	this.wait=new WebDriverWait(driver, Duration.ofSeconds(10));
 }
 
 

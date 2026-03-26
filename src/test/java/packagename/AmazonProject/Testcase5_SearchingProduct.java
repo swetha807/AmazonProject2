@@ -3,10 +3,13 @@ package packagename.AmazonProject;
 
 import org.testng.Assert;
 import org.testng.Reporter;
+import org.testng.annotations.Listeners;
 import org.testng.annotations.Test;
 
+import packagename.Listeneres.Listenerlogic2;
 import packagename.Utilities.Dataprovider;
 //5 Test searching for products using its name like shoe
+@Listeners(Listenerlogic2.class)
 public class Testcase5_SearchingProduct extends BaseClass
 {
 

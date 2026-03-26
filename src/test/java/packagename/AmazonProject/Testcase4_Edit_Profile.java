@@ -2,11 +2,15 @@ package packagename.AmazonProject;
 
 
 import org.testng.Reporter;
+import org.testng.annotations.Listeners;
 import org.testng.annotations.Test;
 import org.testng.asserts.SoftAssert;
 
+import packagename.Listeneres.Listenerlogic2;
 import packagename.Utilities.Dataprovider;
 //4 Check if a user can successfully edit their profile information.
+
+@Listeners(Listenerlogic2.class)
 public class Testcase4_Edit_Profile extends BaseClass
 {
 

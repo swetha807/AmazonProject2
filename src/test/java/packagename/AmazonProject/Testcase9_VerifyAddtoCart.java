@@ -2,12 +2,14 @@ package packagename.AmazonProject;
 
 import org.testng.Assert;
 import org.testng.Reporter;
+import org.testng.annotations.Listeners;
 import org.testng.annotations.Test;
 
+import packagename.Listeneres.Listenerlogic2;
 import packagename.Utilities.Dataprovider;
 //9 Verify that items can be added to the shopping cart from productpages.
 
-
+@Listeners(Listenerlogic2.class)
 public class Testcase9_VerifyAddtoCart extends BaseClass
 {
 

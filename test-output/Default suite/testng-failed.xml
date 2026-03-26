@@ -3,13 +3,13 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="packagename.AmazonProject.Testcase12_VerifyPaymentOptions">
+      <class name="packagename.AmazonProject.Testcase1_NewUserRegister">
         <methods>
-          <include name="launchBrowser"/>
+          <include name="register"/>
           <include name="quitBrowser"/>
-          <include name="verifyAllPaymentMethodsSelectable" invocation-numbers="0"/>
+          <include name="launch"/>
         </methods>
-      </class> <!-- packagename.AmazonProject.Testcase12_VerifyPaymentOptions -->
+      </class> <!-- packagename.AmazonProject.Testcase1_NewUserRegister -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

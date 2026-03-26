@@ -18,13 +18,7 @@ public class SignInpage
 {
 	WebDriver driver;
 	WebDriverWait wait;
-	public SignInpage(WebDriver driver)
-	{
-		this.driver=driver;
-		wait = new WebDriverWait(driver, Duration.ofSeconds(10));
-		PageFactory.initElements(driver, this);
-		
-	}
+	
 	@FindBy(name="email")
 	WebElement email;
 	public void email(String emailid)
@@ -79,9 +73,26 @@ public class SignInpage
 	}
 	@FindBy(id="continue")
 	WebElement verifymobilenumber;
-	public void verifymobilenumber()
+	@FindBy(xpath="//button[text()='Start Puzzle']")
+	WebElement startpuzzle;
+	public void verifymobilenumber() throws InterruptedException
 	{
 		wait.until(ExpectedConditions.elementToBeClickable(verifymobilenumber));
 		verifymobilenumber.click();
+		Thread.sleep(3000);
+		
+	}
+	public void startpuzzle()
+	{
+		wait.until(ExpectedConditions.elementToBeClickable(startpuzzle));
+		startpuzzle.click();
+		
+	}
+	public SignInpage(WebDriver driver)
+	{
+		this.driver=driver;
+		wait = new WebDriverWait(driver, Duration.ofSeconds(10));
+		PageFactory.initElements(driver, this);
+		
 	}
 	}

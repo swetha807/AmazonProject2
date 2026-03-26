@@ -5,11 +5,13 @@ import java.time.Duration;
 
 import org.testng.Assert;
 import org.testng.Reporter;
+import org.testng.annotations.Listeners;
 import org.testng.annotations.Test;
 
+import packagename.Listeneres.Listenerlogic2;
 import packagename.Utilities.Dataprovider;
 //8 Check if products can be sorted by relevance, price, rating, etc.
-
+@Listeners(Listenerlogic2.class)
 public class Testcase8_SortingProducts extends BaseClass
 {
 

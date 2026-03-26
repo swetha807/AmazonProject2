@@ -1,12 +1,13 @@
 package packagename.AmazonProject;
 
 import org.testng.Reporter;
+import org.testng.annotations.Listeners;
 import org.testng.annotations.Test;
 
-
+import packagename.Listeneres.Listenerlogic2;
 import packagename.Utilities.Dataprovider;
 //13 Check if user is able to apply for coupon code while ordering the product.
-
+@Listeners(Listenerlogic2.class)
 public class Testcase13_VerifyOrderwithCouponcode extends BaseClass 
 {
 

@@ -1,12 +1,15 @@
 package packagename.AmazonProject;
 
 import org.testng.Reporter;
+import org.testng.annotations.Listeners;
 import org.testng.annotations.Test;
 
-
+import packagename.Listeneres.Listenerlogic2;
 import packagename.Utilities.Dataprovider;
 //12 Check if user is able to select each payment method
-public class Testcase12_VerifyPaymentOptions extends BaseClass {
+@Listeners(Listenerlogic2.class)
+public class Testcase12_VerifyPaymentOptions extends BaseClass 
+{
 
     @Test(dataProvider = "logindetails", dataProviderClass = Dataprovider.class)
     public void verifyAllPaymentMethodsSelectable(String mobileNo, String password) throws InterruptedException {

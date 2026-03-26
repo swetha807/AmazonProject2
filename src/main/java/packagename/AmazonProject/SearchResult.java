@@ -19,11 +19,7 @@ import org.openqa.selenium.support.ui.WebDriverWait;
 public class SearchResult 
 {
 	WebDriver driver;
-	public SearchResult(WebDriver driver)
-	{
-		this.driver=driver;
-		PageFactory.initElements(driver, this);
-	}
+	
 	@FindBy(id="twotabsearchtextbox")
 	WebElement search;
 	public void search(String productname)
@@ -122,5 +118,9 @@ public class SearchResult
 	    }
 	    return true;
 	}
-	
+	public SearchResult(WebDriver driver)
+	{
+		this.driver=driver;
+		PageFactory.initElements(driver, this);
+	}
 }

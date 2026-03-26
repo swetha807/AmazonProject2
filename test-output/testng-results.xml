@@ -1,20 +1,687 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+<testng-results ignored="0" total="15" passed="15" failed="0" skipped="0">
   <reporter-output>
+    <line>
+      <![CDATA[User successfully navigated to Sign In page]]>
+    </line>
+    <line>
+      <![CDATA[Testcase1_NewUserRegister executed successfully]]>
+    </line>
+    <line>
+      <![CDATA[Testcase is pass]]>
+    </line>
+    <line>
+      <![CDATA[Sign In page opened successfully]]>
+    </line>
+    <line>
+      <![CDATA[Entering username/email]]>
+    </line>
+    <line>
+      <![CDATA[Clicking Continue button]]>
+    </line>
+    <line>
+      <![CDATA[Entering password]]>
+    </line>
+    <line>
+      <![CDATA[Clicking Sign In button]]>
+    </line>
+    <line>
+      <![CDATA[User logged in successfully]]>
+    </line>
+    <line>
+      <![CDATA[Testcase is pass]]>
+    </line>
+    <line>
+      <![CDATA[Clicking Sign In]]>
+    </line>
+    <line>
+      <![CDATA[Entering valid mobile/email: 9550361163]]>
+    </line>
+    <line>
+      <![CDATA[Clicking Continue]]>
+    </line>
+    <line>
+      <![CDATA[Entering invalid password]]>
+    </line>
+    <line>
+      <![CDATA[Login failed as expected with invalid credentials]]>
+    </line>
+    <line>
+      <![CDATA[Testcase is pass]]>
+    </line>
+    <line>
+      <![CDATA[Successfully edited profile name]]>
+    </line>
+    <line>
+      <![CDATA[Testcase is pass]]>
+    </line>
+    <line>
+      <![CDATA[Search for 'shoe' successful,]]>
+    </line>
+    <line>
+      <![CDATA[Testcase is pass]]>
+    </line>
+    <line>
+      <![CDATA[filters working correctly]]>
+    </line>
+    <line>
+      <![CDATA[Testcase is pass]]>
+    </line>
+    <line>
+      <![CDATA[Product details are displayed correctly on the detail page ]]>
+    </line>
+    <line>
+      <![CDATA[Testcase is pass]]>
+    </line>
+    <line>
+      <![CDATA[Products are sorted by price from Low to High successfully]]>
+    </line>
+    <line>
+      <![CDATA[Testcase is pass]]>
+    </line>
+    <line>
+      <![CDATA[Product added to cart successfully]]>
+    </line>
+    <line>
+      <![CDATA[Testcase is pass]]>
+    </line>
+    <line>
+      <![CDATA[Product added to cart]]>
+    </line>
+    <line>
+      <![CDATA[Quantity increased]]>
+    </line>
+    <line>
+      <![CDATA[Quantity decreased]]>
+    </line>
+    <line>
+      <![CDATA[Item removed from cart]]>
+    </line>
+    <line>
+      <![CDATA[Testcase is pass]]>
+    </line>
+    <line>
+      <![CDATA[Test Completed Successfully]]>
+    </line>
+    <line>
+      <![CDATA[Testcase is pass]]>
+    </line>
     <line>
       <![CDATA[Payment method selected]]>
     </line>
+    <line>
+      <![CDATA[Testcase is pass]]>
+    </line>
+    <line>
+      <![CDATA[Coupon applied successfully]]>
+    </line>
+    <line>
+      <![CDATA[Testcase is pass]]>
+    </line>
+    <line>
+      <![CDATA[Testcase is pass]]>
+    </line>
+    <line>
+      <![CDATA[Product added to cart successfully]]>
+    </line>
+    <line>
+      <![CDATA[ Cart page reached successfully without login]]>
+    </line>
+    <line>
+      <![CDATA[Testcase is pass]]>
+    </line>
   </reporter-output>
-  <suite started-at="2026-03-20T14:20:31 IST" name="Failed suite [Default suite]" finished-at="2026-03-20T14:21:37 IST" duration-ms="66499">
+  <suite started-at="2026-03-25T02:13:03 IST" name="Suite" finished-at="2026-03-25T02:22:28 IST" duration-ms="564628">
     <groups>
     </groups>
-    <test started-at="2026-03-20T14:20:31 IST" name="Default test(failed)" finished-at="2026-03-20T14:21:37 IST" duration-ms="66499">
-      <class name="packagename.AmazonProject.Testcase12_VerifyPaymentOptions">
-        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:packagename.AmazonProject.Testcase12_VerifyPaymentOptions@5e0e82ae]" started-at="2026-03-20T14:20:32 IST" name="launchBrowser" finished-at="2026-03-20T14:20:36 IST" duration-ms="4030" status="PASS">
+    <test started-at="2026-03-25T02:13:03 IST" name="Test" finished-at="2026-03-25T02:22:28 IST" duration-ms="564628">
+      <class name="packagename.AmazonProject.Testcase13_VerifyOrderwithCouponcode">
+        <test-method is-config="true" signature="launch(java.lang.String)[pri:0, instance:packagename.AmazonProject.Testcase13_VerifyOrderwithCouponcode@45c7e403]" started-at="2026-03-25T02:20:05 IST" name="launch" finished-at="2026-03-25T02:20:08 IST" duration-ms="2643" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- launchBrowser -->
-        <test-method signature="verifyAllPaymentMethodsSelectable(java.lang.String,java.lang.String)[pri:0, instance:packagename.AmazonProject.Testcase12_VerifyPaymentOptions@5e0e82ae]" started-at="2026-03-20T14:20:36 IST" name="verifyAllPaymentMethodsSelectable" data-provider="logindetails" finished-at="2026-03-20T14:21:35 IST" duration-ms="58416" status="PASS">
+        </test-method> <!-- launch -->
+        <test-method signature="verifyuserapplycouponcode(java.lang.String,java.lang.String)[pri:0, instance:packagename.AmazonProject.Testcase13_VerifyOrderwithCouponcode@45c7e403]" started-at="2026-03-25T02:20:08 IST" name="verifyuserapplycouponcode" data-provider="logindetails" finished-at="2026-03-25T02:21:32 IST" duration-ms="84121" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[9550361163]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[swetha@123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[Coupon applied successfully]]>
+            </line>
+            <line>
+              <![CDATA[Testcase is pass]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- verifyuserapplycouponcode -->
+        <test-method is-config="true" signature="quitBrowser()[pri:0, instance:packagename.AmazonProject.Testcase13_VerifyOrderwithCouponcode@45c7e403]" started-at="2026-03-25T02:21:32 IST" name="quitBrowser" finished-at="2026-03-25T02:21:33 IST" duration-ms="777" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quitBrowser -->
+      </class> <!-- packagename.AmazonProject.Testcase13_VerifyOrderwithCouponcode -->
+      <class name="packagename.AmazonProject.Testcase15_CartWithoutLogin">
+        <test-method is-config="true" signature="launch(java.lang.String)[pri:0, instance:packagename.AmazonProject.Testcase15_CartWithoutLogin@710f4dc7]" started-at="2026-03-25T02:22:04 IST" name="launch" finished-at="2026-03-25T02:22:08 IST" duration-ms="3564" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method signature="reachCartWithoutLogin()[pri:0, instance:packagename.AmazonProject.Testcase15_CartWithoutLogin@710f4dc7]" started-at="2026-03-25T02:22:08 IST" name="reachCartWithoutLogin" finished-at="2026-03-25T02:22:27 IST" duration-ms="19249" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Product added to cart successfully]]>
+            </line>
+            <line>
+              <![CDATA[ Cart page reached successfully without login]]>
+            </line>
+            <line>
+              <![CDATA[Testcase is pass]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- reachCartWithoutLogin -->
+        <test-method is-config="true" signature="quitBrowser()[pri:0, instance:packagename.AmazonProject.Testcase15_CartWithoutLogin@710f4dc7]" started-at="2026-03-25T02:22:27 IST" name="quitBrowser" finished-at="2026-03-25T02:22:28 IST" duration-ms="516" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quitBrowser -->
+      </class> <!-- packagename.AmazonProject.Testcase15_CartWithoutLogin -->
+      <class name="packagename.AmazonProject.Testcase7_VerifyProductDetailPage">
+        <test-method is-config="true" signature="launch(java.lang.String)[pri:0, instance:packagename.AmazonProject.Testcase7_VerifyProductDetailPage@24aed80c]" started-at="2026-03-25T02:15:18 IST" name="launch" finished-at="2026-03-25T02:15:22 IST" duration-ms="3517" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method signature="VerifyProductDetailPage(java.lang.String,java.lang.String)[pri:0, instance:packagename.AmazonProject.Testcase7_VerifyProductDetailPage@24aed80c]" started-at="2026-03-25T02:15:22 IST" name="VerifyProductDetailPage" data-provider="logindetails" finished-at="2026-03-25T02:15:49 IST" duration-ms="26992" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[9550361163]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[swetha@123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[Product details are displayed correctly on the detail page ]]>
+            </line>
+            <line>
+              <![CDATA[Testcase is pass]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- VerifyProductDetailPage -->
+        <test-method is-config="true" signature="quitBrowser()[pri:0, instance:packagename.AmazonProject.Testcase7_VerifyProductDetailPage@24aed80c]" started-at="2026-03-25T02:15:49 IST" name="quitBrowser" finished-at="2026-03-25T02:15:49 IST" duration-ms="553" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quitBrowser -->
+      </class> <!-- packagename.AmazonProject.Testcase7_VerifyProductDetailPage -->
+      <class name="packagename.AmazonProject.Testcase5_SearchingProduct">
+        <test-method is-config="true" signature="launch(java.lang.String)[pri:0, instance:packagename.AmazonProject.Testcase5_SearchingProduct@24269709]" started-at="2026-03-25T02:14:15 IST" name="launch" finished-at="2026-03-25T02:14:18 IST" duration-ms="2639" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method signature="SearchingProduct(java.lang.String,java.lang.String)[pri:0, instance:packagename.AmazonProject.Testcase5_SearchingProduct@24269709]" started-at="2026-03-25T02:14:18 IST" name="SearchingProduct" data-provider="logindetails" finished-at="2026-03-25T02:14:36 IST" duration-ms="17889" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[9550361163]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[swetha@123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[Search for 'shoe' successful,]]>
+            </line>
+            <line>
+              <![CDATA[Testcase is pass]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- SearchingProduct -->
+        <test-method is-config="true" signature="quitBrowser()[pri:0, instance:packagename.AmazonProject.Testcase5_SearchingProduct@24269709]" started-at="2026-03-25T02:14:36 IST" name="quitBrowser" finished-at="2026-03-25T02:14:37 IST" duration-ms="520" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quitBrowser -->
+      </class> <!-- packagename.AmazonProject.Testcase5_SearchingProduct -->
+      <class name="packagename.AmazonProject.Testcase11_ValidateCompleteCheckoutProcess">
+        <test-method is-config="true" signature="launch(java.lang.String)[pri:0, instance:packagename.AmazonProject.Testcase11_ValidateCompleteCheckoutProcess@279fedbd]" started-at="2026-03-25T02:17:54 IST" name="launch" finished-at="2026-03-25T02:17:59 IST" duration-ms="4891" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method signature="ValidateCheckoutProcess(java.lang.String,java.lang.String)[pri:0, instance:packagename.AmazonProject.Testcase11_ValidateCompleteCheckoutProcess@279fedbd]" started-at="2026-03-25T02:17:59 IST" name="ValidateCheckoutProcess" data-provider="logindetails" finished-at="2026-03-25T02:19:02 IST" duration-ms="63438" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[9550361163]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[swetha@123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[Test Completed Successfully]]>
+            </line>
+            <line>
+              <![CDATA[Testcase is pass]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- ValidateCheckoutProcess -->
+        <test-method is-config="true" signature="quitBrowser()[pri:0, instance:packagename.AmazonProject.Testcase11_ValidateCompleteCheckoutProcess@279fedbd]" started-at="2026-03-25T02:19:02 IST" name="quitBrowser" finished-at="2026-03-25T02:19:03 IST" duration-ms="644" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quitBrowser -->
+      </class> <!-- packagename.AmazonProject.Testcase11_ValidateCompleteCheckoutProcess -->
+      <class name="packagename.AmazonProject.Testcase8_SortingProducts">
+        <test-method is-config="true" signature="launch(java.lang.String)[pri:0, instance:packagename.AmazonProject.Testcase8_SortingProducts@3a52dba3]" started-at="2026-03-25T02:15:49 IST" name="launch" finished-at="2026-03-25T02:15:52 IST" duration-ms="2524" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method signature="SortingProducts(java.lang.String,java.lang.String)[pri:0, instance:packagename.AmazonProject.Testcase8_SortingProducts@3a52dba3]" started-at="2026-03-25T02:15:52 IST" name="SortingProducts" data-provider="logindetails" finished-at="2026-03-25T02:16:11 IST" duration-ms="18925" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[9550361163]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[swetha@123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[Products are sorted by price from Low to High successfully]]>
+            </line>
+            <line>
+              <![CDATA[Testcase is pass]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- SortingProducts -->
+        <test-method is-config="true" signature="quitBrowser()[pri:0, instance:packagename.AmazonProject.Testcase8_SortingProducts@3a52dba3]" started-at="2026-03-25T02:16:11 IST" name="quitBrowser" finished-at="2026-03-25T02:16:12 IST" duration-ms="476" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quitBrowser -->
+      </class> <!-- packagename.AmazonProject.Testcase8_SortingProducts -->
+      <class name="packagename.AmazonProject.Testcase9_VerifyAddtoCart">
+        <test-method is-config="true" signature="launch(java.lang.String)[pri:0, instance:packagename.AmazonProject.Testcase9_VerifyAddtoCart@2a5c8d3f]" started-at="2026-03-25T02:16:12 IST" name="launch" finished-at="2026-03-25T02:16:14 IST" duration-ms="2723" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method signature="VerifyAddtoCart(java.lang.String,java.lang.String)[pri:0, instance:packagename.AmazonProject.Testcase9_VerifyAddtoCart@2a5c8d3f]" started-at="2026-03-25T02:16:14 IST" name="VerifyAddtoCart" data-provider="logindetails" finished-at="2026-03-25T02:17:07 IST" duration-ms="52484" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[9550361163]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[swetha@123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[Product added to cart successfully]]>
+            </line>
+            <line>
+              <![CDATA[Testcase is pass]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- VerifyAddtoCart -->
+        <test-method is-config="true" signature="quitBrowser()[pri:0, instance:packagename.AmazonProject.Testcase9_VerifyAddtoCart@2a5c8d3f]" started-at="2026-03-25T02:17:07 IST" name="quitBrowser" finished-at="2026-03-25T02:17:08 IST" duration-ms="626" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quitBrowser -->
+      </class> <!-- packagename.AmazonProject.Testcase9_VerifyAddtoCart -->
+      <class name="packagename.AmazonProject.Testcase2_Login_Amazon">
+        <test-method is-config="true" signature="launch(java.lang.String)[pri:0, instance:packagename.AmazonProject.Testcase2_Login_Amazon@1ce24091]" started-at="2026-03-25T02:13:23 IST" name="launch" finished-at="2026-03-25T02:13:28 IST" duration-ms="4552" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method signature="withValidCredentials(java.lang.String,java.lang.String)[pri:0, instance:packagename.AmazonProject.Testcase2_Login_Amazon@1ce24091]" started-at="2026-03-25T02:13:28 IST" name="withValidCredentials" data-provider="logindetails" finished-at="2026-03-25T02:13:36 IST" duration-ms="7682" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[9550361163]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[swetha@123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[Sign In page opened successfully]]>
+            </line>
+            <line>
+              <![CDATA[Entering username/email]]>
+            </line>
+            <line>
+              <![CDATA[Clicking Continue button]]>
+            </line>
+            <line>
+              <![CDATA[Entering password]]>
+            </line>
+            <line>
+              <![CDATA[Clicking Sign In button]]>
+            </line>
+            <line>
+              <![CDATA[User logged in successfully]]>
+            </line>
+            <line>
+              <![CDATA[Testcase is pass]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- withValidCredentials -->
+        <test-method is-config="true" signature="quitBrowser()[pri:0, instance:packagename.AmazonProject.Testcase2_Login_Amazon@1ce24091]" started-at="2026-03-25T02:13:36 IST" name="quitBrowser" finished-at="2026-03-25T02:13:36 IST" duration-ms="499" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quitBrowser -->
+      </class> <!-- packagename.AmazonProject.Testcase2_Login_Amazon -->
+      <class name="packagename.AmazonProject.Testcase3_Login_invalidcredentials">
+        <test-method is-config="true" signature="launch(java.lang.String)[pri:0, instance:packagename.AmazonProject.Testcase3_Login_invalidcredentials@5dda768f]" started-at="2026-03-25T02:13:36 IST" name="launch" finished-at="2026-03-25T02:13:39 IST" duration-ms="2588" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method signature="withInValidCredentials(java.lang.String,java.lang.String)[pri:0, instance:packagename.AmazonProject.Testcase3_Login_invalidcredentials@5dda768f]" started-at="2026-03-25T02:13:39 IST" name="withInValidCredentials" data-provider="invalidlogindetails" finished-at="2026-03-25T02:13:56 IST" duration-ms="16952" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[9550361163]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[swewth]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[Clicking Sign In]]>
+            </line>
+            <line>
+              <![CDATA[Entering valid mobile/email: 9550361163]]>
+            </line>
+            <line>
+              <![CDATA[Clicking Continue]]>
+            </line>
+            <line>
+              <![CDATA[Entering invalid password]]>
+            </line>
+            <line>
+              <![CDATA[Login failed as expected with invalid credentials]]>
+            </line>
+            <line>
+              <![CDATA[Testcase is pass]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- withInValidCredentials -->
+        <test-method is-config="true" signature="quitBrowser()[pri:0, instance:packagename.AmazonProject.Testcase3_Login_invalidcredentials@5dda768f]" started-at="2026-03-25T02:13:56 IST" name="quitBrowser" finished-at="2026-03-25T02:13:57 IST" duration-ms="609" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quitBrowser -->
+      </class> <!-- packagename.AmazonProject.Testcase3_Login_invalidcredentials -->
+      <class name="packagename.AmazonProject.Testcase10_VerifyUpdateAndRemoveFromCart">
+        <test-method is-config="true" signature="launch(java.lang.String)[pri:0, instance:packagename.AmazonProject.Testcase10_VerifyUpdateAndRemoveFromCart@752325ad]" started-at="2026-03-25T02:17:08 IST" name="launch" finished-at="2026-03-25T02:17:10 IST" duration-ms="2508" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method signature="VerifyUpdateAndRemoveFromCart(java.lang.String,java.lang.String)[pri:0, instance:packagename.AmazonProject.Testcase10_VerifyUpdateAndRemoveFromCart@752325ad]" started-at="2026-03-25T02:17:10 IST" name="VerifyUpdateAndRemoveFromCart" data-provider="logindetails" finished-at="2026-03-25T02:17:53 IST" duration-ms="42604" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[9550361163]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[swetha@123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[Product added to cart]]>
+            </line>
+            <line>
+              <![CDATA[Quantity increased]]>
+            </line>
+            <line>
+              <![CDATA[Quantity decreased]]>
+            </line>
+            <line>
+              <![CDATA[Item removed from cart]]>
+            </line>
+            <line>
+              <![CDATA[Testcase is pass]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- VerifyUpdateAndRemoveFromCart -->
+        <test-method is-config="true" signature="quitBrowser()[pri:0, instance:packagename.AmazonProject.Testcase10_VerifyUpdateAndRemoveFromCart@752325ad]" started-at="2026-03-25T02:17:53 IST" name="quitBrowser" finished-at="2026-03-25T02:17:54 IST" duration-ms="531" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quitBrowser -->
+      </class> <!-- packagename.AmazonProject.Testcase10_VerifyUpdateAndRemoveFromCart -->
+      <class name="packagename.AmazonProject.Testcase14_RatingLastOderProduct2">
+        <test-method is-config="true" signature="launch(java.lang.String)[pri:0, instance:packagename.AmazonProject.Testcase14_RatingLastOderProduct2@2925bf5b]" started-at="2026-03-25T02:21:33 IST" name="launch" finished-at="2026-03-25T02:21:36 IST" duration-ms="2832" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method signature="ratingLastOderedProduct(java.lang.String,java.lang.String)[pri:0, instance:packagename.AmazonProject.Testcase14_RatingLastOderProduct2@2925bf5b]" started-at="2026-03-25T02:21:36 IST" name="ratingLastOderedProduct" data-provider="logindetails" finished-at="2026-03-25T02:22:03 IST" duration-ms="27407" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[9550361163]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[swetha@123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[Testcase is pass]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- ratingLastOderedProduct -->
+        <test-method is-config="true" signature="quitBrowser()[pri:0, instance:packagename.AmazonProject.Testcase14_RatingLastOderProduct2@2925bf5b]" started-at="2026-03-25T02:22:03 IST" name="quitBrowser" finished-at="2026-03-25T02:22:04 IST" duration-ms="653" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quitBrowser -->
+      </class> <!-- packagename.AmazonProject.Testcase14_RatingLastOderProduct2 -->
+      <class name="packagename.AmazonProject.Testcase4_Edit_Profile">
+        <test-method is-config="true" signature="launch(java.lang.String)[pri:0, instance:packagename.AmazonProject.Testcase4_Edit_Profile@7a8c8dcf]" started-at="2026-03-25T02:13:57 IST" name="launch" finished-at="2026-03-25T02:14:02 IST" duration-ms="4781" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method signature="Edit_Profile(java.lang.String,java.lang.String)[pri:0, instance:packagename.AmazonProject.Testcase4_Edit_Profile@7a8c8dcf]" started-at="2026-03-25T02:14:02 IST" name="Edit_Profile" data-provider="logindetails" finished-at="2026-03-25T02:14:15 IST" duration-ms="13085" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[9550361163]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[swetha@123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[Successfully edited profile name]]>
+            </line>
+            <line>
+              <![CDATA[Testcase is pass]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- Edit_Profile -->
+        <test-method is-config="true" signature="quitBrowser()[pri:0, instance:packagename.AmazonProject.Testcase4_Edit_Profile@7a8c8dcf]" started-at="2026-03-25T02:14:15 IST" name="quitBrowser" finished-at="2026-03-25T02:14:15 IST" duration-ms="482" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quitBrowser -->
+      </class> <!-- packagename.AmazonProject.Testcase4_Edit_Profile -->
+      <class name="packagename.AmazonProject.Testcase1_NewUserRegister">
+        <test-method is-config="true" signature="launch(java.lang.String)[pri:0, instance:packagename.AmazonProject.Testcase1_NewUserRegister@2d1ef81a]" started-at="2026-03-25T02:13:04 IST" name="launch" finished-at="2026-03-25T02:13:08 IST" duration-ms="3447" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method signature="register(java.lang.String,java.lang.String)[pri:0, instance:packagename.AmazonProject.Testcase1_NewUserRegister@2d1ef81a]" started-at="2026-03-25T02:13:08 IST" name="register" data-provider="Newusercredentials" finished-at="2026-03-25T02:13:22 IST" duration-ms="14759" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[swetha]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[dhriti@1234]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[User successfully navigated to Sign In page]]>
+            </line>
+            <line>
+              <![CDATA[Testcase1_NewUserRegister executed successfully]]>
+            </line>
+            <line>
+              <![CDATA[Testcase is pass]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- register -->
+        <test-method is-config="true" signature="quitBrowser()[pri:0, instance:packagename.AmazonProject.Testcase1_NewUserRegister@2d1ef81a]" started-at="2026-03-25T02:13:22 IST" name="quitBrowser" finished-at="2026-03-25T02:13:23 IST" duration-ms="804" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quitBrowser -->
+      </class> <!-- packagename.AmazonProject.Testcase1_NewUserRegister -->
+      <class name="packagename.AmazonProject.Testcase12_VerifyPaymentOptions">
+        <test-method is-config="true" signature="launch(java.lang.String)[pri:0, instance:packagename.AmazonProject.Testcase12_VerifyPaymentOptions@b3ca52e]" started-at="2026-03-25T02:19:03 IST" name="launch" finished-at="2026-03-25T02:19:08 IST" duration-ms="4712" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method signature="verifyAllPaymentMethodsSelectable(java.lang.String,java.lang.String)[pri:0, instance:packagename.AmazonProject.Testcase12_VerifyPaymentOptions@b3ca52e]" started-at="2026-03-25T02:19:08 IST" name="verifyAllPaymentMethodsSelectable" data-provider="logindetails" finished-at="2026-03-25T02:20:04 IST" duration-ms="56844" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -31,13 +698,55 @@
             <line>
               <![CDATA[Payment method selected]]>
             </line>
+            <line>
+              <![CDATA[Testcase is pass]]>
+            </line>
           </reporter-output>
         </test-method> <!-- verifyAllPaymentMethodsSelectable -->
-        <test-method is-config="true" signature="quitBrowser()[pri:0, instance:packagename.AmazonProject.Testcase12_VerifyPaymentOptions@5e0e82ae]" started-at="2026-03-20T14:21:35 IST" name="quitBrowser" finished-at="2026-03-20T14:21:37 IST" duration-ms="2515" status="PASS">
+        <test-method is-config="true" signature="quitBrowser()[pri:0, instance:packagename.AmazonProject.Testcase12_VerifyPaymentOptions@b3ca52e]" started-at="2026-03-25T02:20:05 IST" name="quitBrowser" finished-at="2026-03-25T02:20:05 IST" duration-ms="655" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- quitBrowser -->
       </class> <!-- packagename.AmazonProject.Testcase12_VerifyPaymentOptions -->
-    </test> <!-- Default test(failed) -->
-  </suite> <!-- Failed suite [Default suite] -->
+      <class name="packagename.AmazonProject.Testcase6_SearchingProduct_withFilters">
+        <test-method is-config="true" signature="launch(java.lang.String)[pri:0, instance:packagename.AmazonProject.Testcase6_SearchingProduct_withFilters@2aceadd4]" started-at="2026-03-25T02:14:37 IST" name="launch" finished-at="2026-03-25T02:14:42 IST" duration-ms="4872" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method signature="SearchingProduct_withFilters(java.lang.String,java.lang.String)[pri:0, instance:packagename.AmazonProject.Testcase6_SearchingProduct_withFilters@2aceadd4]" started-at="2026-03-25T02:14:42 IST" name="SearchingProduct_withFilters" data-provider="logindetails" finished-at="2026-03-25T02:15:17 IST" duration-ms="35758" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[9550361163]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[swetha@123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+            <line>
+              <![CDATA[filters working correctly]]>
+            </line>
+            <line>
+              <![CDATA[Testcase is pass]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- SearchingProduct_withFilters -->
+        <test-method is-config="true" signature="quitBrowser()[pri:0, instance:packagename.AmazonProject.Testcase6_SearchingProduct_withFilters@2aceadd4]" started-at="2026-03-25T02:15:18 IST" name="quitBrowser" finished-at="2026-03-25T02:15:18 IST" duration-ms="500" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quitBrowser -->
+      </class> <!-- packagename.AmazonProject.Testcase6_SearchingProduct_withFilters -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
 </testng-results>

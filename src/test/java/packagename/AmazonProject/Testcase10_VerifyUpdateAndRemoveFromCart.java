@@ -3,12 +3,14 @@ package packagename.AmazonProject;
 
 import org.testng.Assert;
 import org.testng.Reporter;
+import org.testng.annotations.Listeners;
 import org.testng.annotations.Test;
 
+import packagename.Listeneres.Listenerlogic2;
 import packagename.Utilities.Dataprovider;
 //10 Test updating item quantities and removing items from the cart.
 
-
+@Listeners(Listenerlogic2.class)
 public class Testcase10_VerifyUpdateAndRemoveFromCart extends BaseClass
 {
 

@@ -8,11 +8,14 @@ import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
 import org.testng.Assert;
 import org.testng.Reporter;
+import org.testng.annotations.Listeners;
 import org.testng.annotations.Test;
+
+import packagename.Listeneres.Listenerlogic2;
 
 
 //15 Reach till cart page without login in amazon application
-
+@Listeners(Listenerlogic2.class)
 
 public class Testcase15_CartWithoutLogin extends BaseClass
 {

@@ -2,15 +2,17 @@ package packagename.AmazonProject;
 
 
 import org.testng.Reporter;
+import org.testng.annotations.Listeners;
 import org.testng.annotations.Test;
 import org.testng.asserts.SoftAssert;
 
+import packagename.Listeneres.Listenerlogic2;
 import packagename.Utilities.Dataprovider;
 //7 Ensure that the product detail page displays all necessary
 //information (price, reviews, description).
 
 
-
+@Listeners(Listenerlogic2.class)
 public class Testcase7_VerifyProductDetailPage extends BaseClass
 {
 

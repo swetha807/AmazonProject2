@@ -3,13 +3,15 @@ package packagename.AmazonProject;
 
 import org.testng.Assert;
 import org.testng.Reporter;
+import org.testng.annotations.Listeners;
 import org.testng.annotations.Test;
 import org.testng.asserts.SoftAssert;
 
+import packagename.Listeneres.Listenerlogic2;
 import packagename.Utilities.Dataprovider;
 //6 Verify that searching with filters (e.g., category, price range) yields
 //accurate results
-
+@Listeners(Listenerlogic2.class)
 public class Testcase6_SearchingProduct_withFilters extends BaseClass
 {
 

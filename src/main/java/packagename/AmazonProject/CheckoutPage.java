@@ -18,13 +18,8 @@ public class CheckoutPage
 {
 	
 	WebDriver driver;
-	 WebDriverWait wait;
-	public CheckoutPage(WebDriver driver)
-	{
-		this.driver=driver;
-		PageFactory.initElements(driver, this);
-		wait = new WebDriverWait(driver, Duration.ofSeconds(10));
-	}
+	WebDriverWait wait;
+	
 	@FindBy(id="checkout-deliveryAddressPanel")
 	WebElement selectAddress;
 	
@@ -38,10 +33,13 @@ public class CheckoutPage
 	public void selectDeliveryAddress(int index) 
 	{
 
-	    if (selectdeliveryAddress.size() > index) {
+	    if (selectdeliveryAddress.size() > index) 
+	    {
 	        WebElement address = selectdeliveryAddress.get(index);
 	        address.click();
-	    } else {
+	    } 
+	    else 
+	    {
 	        throw new RuntimeException("Address index not available");
 	    }
 	}
@@ -115,8 +113,7 @@ public class CheckoutPage
             break;
 
         case 5: // Cash on Delivery
-        case 6: // Amazon Pay Balance
-            // Nothing extra required*/
+        case 6: // Amazon Pay Balance*/
             break;
 
         default:
@@ -125,7 +122,7 @@ public class CheckoutPage
     }
 
 		@FindBy(xpath="//div[@class='a-row pmts-add-cc-default-trigger']")
-		WebElement addnewcard;
+		 private WebElement addnewcard;
 		@FindBy(name="ApxSecureIframe")
 		WebElement frameid;
 		@FindBy(name="addCreditCardNumber")
@@ -233,6 +230,12 @@ public class CheckoutPage
 		{
 			
 			verifybutton.click();
+		}
+		public CheckoutPage(WebDriver driver)
+		{
+			this.driver=driver;
+			PageFactory.initElements(driver, this);
+			wait = new WebDriverWait(driver, Duration.ofSeconds(10));
 		}
 }
 

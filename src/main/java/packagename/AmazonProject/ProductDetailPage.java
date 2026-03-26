@@ -27,19 +27,23 @@ public class ProductDetailPage
     @FindBy(xpath = "//div[@id='detailBullets_feature_div']")
     WebElement description;
 
-    public String getTitle() {
+    public String getTitle() 
+    {
         return title.getText();
     }
 
-    public String getPrice() {
+    public String getPrice() 
+    {
         return price.getText();
     }
 
-    public String getReviews() {
+    public String getReviews() 
+    {
         return reviews.getText();
     }
 
-    public String getDescription() {
+    public String getDescription() 
+    {
         return description.getText();
     }
 

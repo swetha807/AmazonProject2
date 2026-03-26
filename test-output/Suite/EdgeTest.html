@@ -1,0 +1,331 @@
+<html>
+<head>
+<title>TestNG:  EdgeTest</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>EdgeTest</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>5/2/0</td>
+</tr><tr>
+<td>Started on:</td><td>Wed Mar 25 01:42:22 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>497 seconds (497526 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='packagename.AmazonProject.Testcase12_VerifyPaymentOptions.verifyAllPaymentMethodsSelectable()'><b>verifyAllPaymentMethodsSelectable</b><br>Test class: packagename.AmazonProject.Testcase12_VerifyPaymentOptions<br>Parameters: 9550361163, swetha@123<br/>
+<a href="#Output-317869742" onClick='toggleBox("Output-317869742", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-317869742" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-317869742">
+Testcase is fail<br/>
+</div>
+</td>
+<td><div><pre>org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element &lt;span class=&quot;a-button-inner&quot;&gt;...&lt;/span&gt; is not clickable at point (1116, 110). Other element would receive the click: &lt;div class=&quot;section-overwrap&quot; style=&quot;opacity: 0.5; width: 418px; height: 225px;&quot;&gt;&lt;/div&gt;
+  (Session info: MicrosoftEdge=146.0.3856.72)
+Build info: version: &apos;4.38.0&apos;, revision: &apos;6b412e825c*&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.6&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [1cb614d0d05baf7b7666a66413e2654b, clickElement {id=f.4456BB26AA9CEE7CFA3A3D69379DEAF6.d.F616EB5E88D654815673016C9834D60D.e.684}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 146.0.3856.72, fedcm:accounts: true, goog:processID: 15244, ms:edgeOptions: {debuggerAddress: localhost:63511}, msedge: {msedgedriverVersion: 146.0.3856.78 (036e00227783..., userDataDir: C:\Users\Dell\AppData\Local...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63511/devtoo..., se:cdpVersion: 146.0.3856.72, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[EdgeDriver: MicrosoftEdge on windows (1cb614d0d05baf7b7666a66413e2654b)] -&gt; xpath: (//span[@class=&apos;a-button-inner&apos;])[1]]
+Session ID: 1cb614d0d05baf7b7666a66413e2654b
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at jdk.proxy2/jdk.proxy2.$Proxy16.click(Unknown Source)
+	at packagename.AmazonProject.PaymentPage.clickUseThisPayment(PaymentPage.java:108)
+	at packagename.AmazonProject.Testcase12_VerifyPaymentOptions.verifyAllPaymentMethodsSelectable(Testcase12_VerifyPaymentOptions.java:67)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+... Removed 20 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace317869742", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace317869742'><pre>org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element &lt;span class=&quot;a-button-inner&quot;&gt;...&lt;/span&gt; is not clickable at point (1116, 110). Other element would receive the click: &lt;div class=&quot;section-overwrap&quot; style=&quot;opacity: 0.5; width: 418px; height: 225px;&quot;&gt;&lt;/div&gt;
+  (Session info: MicrosoftEdge=146.0.3856.72)
+Build info: version: &apos;4.38.0&apos;, revision: &apos;6b412e825c*&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.6&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [1cb614d0d05baf7b7666a66413e2654b, clickElement {id=f.4456BB26AA9CEE7CFA3A3D69379DEAF6.d.F616EB5E88D654815673016C9834D60D.e.684}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 146.0.3856.72, fedcm:accounts: true, goog:processID: 15244, ms:edgeOptions: {debuggerAddress: localhost:63511}, msedge: {msedgedriverVersion: 146.0.3856.78 (036e00227783..., userDataDir: C:\Users\Dell\AppData\Local...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63511/devtoo..., se:cdpVersion: 146.0.3856.72, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[EdgeDriver: MicrosoftEdge on windows (1cb614d0d05baf7b7666a66413e2654b)] -&gt; xpath: (//span[@class=&apos;a-button-inner&apos;])[1]]
+Session ID: 1cb614d0d05baf7b7666a66413e2654b
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at jdk.proxy2/jdk.proxy2.$Proxy16.click(Unknown Source)
+	at packagename.AmazonProject.PaymentPage.clickUseThisPayment(PaymentPage.java:108)
+	at packagename.AmazonProject.Testcase12_VerifyPaymentOptions.verifyAllPaymentMethodsSelectable(Testcase12_VerifyPaymentOptions.java:67)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+</pre></div></td>
+<td>59</td>
+<td>packagename.AmazonProject.Testcase12_VerifyPaymentOptions@7494f96a</td></tr>
+<tr>
+<td title='packagename.AmazonProject.Testcase13_VerifyOrderwithCouponcode.verifyuserapplycouponcode()'><b>verifyuserapplycouponcode</b><br>Test class: packagename.AmazonProject.Testcase13_VerifyOrderwithCouponcode<br>Parameters: 9550361163, swetha@123<br/>
+<a href="#Output-1286032171" onClick='toggleBox("Output-1286032171", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1286032171" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1286032171">
+Testcase is fail<br/>
+</div>
+</td>
+<td><div><pre>org.openqa.selenium.ElementNotInteractableException: element not interactable
+  (Session info: MicrosoftEdge=146.0.3856.72)
+Build info: version: &apos;4.38.0&apos;, revision: &apos;6b412e825c*&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.6&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [c48d930c11cf464751ca8098fb23f3a0, clickElement {id=f.9373E9C79D3D87BC3C9698904BB586BF.d.FEADBA79418CDE13A6EC62339928534A.e.352}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 146.0.3856.72, fedcm:accounts: true, goog:processID: 240, ms:edgeOptions: {debuggerAddress: localhost:63670}, msedge: {msedgedriverVersion: 146.0.3856.78 (036e00227783..., userDataDir: C:\Users\Dell\AppData\Local...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63670/devtoo..., se:cdpVersion: 146.0.3856.72, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[EdgeDriver: MicrosoftEdge on windows (c48d930c11cf464751ca8098fb23f3a0)] -&gt; xpath: (//input[@type=&apos;submit&apos;])[2]]
+Session ID: c48d930c11cf464751ca8098fb23f3a0
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at jdk.proxy2/jdk.proxy2.$Proxy16.click(Unknown Source)
+	at packagename.AmazonProject.CheckoutPage.delivertothisAddress(CheckoutPage.java:51)
+	at packagename.AmazonProject.Testcase13_VerifyOrderwithCouponcode.verifyuserapplycouponcode(Testcase13_VerifyOrderwithCouponcode.java:50)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+... Removed 20 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1286032171", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1286032171'><pre>org.openqa.selenium.ElementNotInteractableException: element not interactable
+  (Session info: MicrosoftEdge=146.0.3856.72)
+Build info: version: &apos;4.38.0&apos;, revision: &apos;6b412e825c*&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.6&apos;
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [c48d930c11cf464751ca8098fb23f3a0, clickElement {id=f.9373E9C79D3D87BC3C9698904BB586BF.d.FEADBA79418CDE13A6EC62339928534A.e.352}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 146.0.3856.72, fedcm:accounts: true, goog:processID: 240, ms:edgeOptions: {debuggerAddress: localhost:63670}, msedge: {msedgedriverVersion: 146.0.3856.78 (036e00227783..., userDataDir: C:\Users\Dell\AppData\Local...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63670/devtoo..., se:cdpVersion: 146.0.3856.72, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[EdgeDriver: MicrosoftEdge on windows (c48d930c11cf464751ca8098fb23f3a0)] -&gt; xpath: (//input[@type=&apos;submit&apos;])[2]]
+Session ID: c48d930c11cf464751ca8098fb23f3a0
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at jdk.proxy2/jdk.proxy2.$Proxy16.click(Unknown Source)
+	at packagename.AmazonProject.CheckoutPage.delivertothisAddress(CheckoutPage.java:51)
+	at packagename.AmazonProject.Testcase13_VerifyOrderwithCouponcode.verifyuserapplycouponcode(Testcase13_VerifyOrderwithCouponcode.java:50)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+</pre></div></td>
+<td>82</td>
+<td>packagename.AmazonProject.Testcase13_VerifyOrderwithCouponcode@561b6512</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='packagename.AmazonProject.Testcase15_CartWithoutLogin.reachCartWithoutLogin()'><b>reachCartWithoutLogin</b><br>Test class: packagename.AmazonProject.Testcase15_CartWithoutLogin<br/>
+<a href="#Output-1722851908" onClick='toggleBox("Output-1722851908", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1722851908" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1722851908">
+Product added to cart successfully<br/>
+ Cart page reached successfully without login<br/>
+Testcase is pass<br/>
+</div>
+</td>
+<td></td>
+<td>18</td>
+<td>packagename.AmazonProject.Testcase15_CartWithoutLogin@1757cd72</td></tr>
+<tr>
+<td title='packagename.AmazonProject.Testcase14_RatingLastOderProduct2.ratingLastOderedProduct()'><b>ratingLastOderedProduct</b><br>Test class: packagename.AmazonProject.Testcase14_RatingLastOderProduct2<br>Parameters: 9550361163, swetha@123<br/>
+<a href="#Output-105797299" onClick='toggleBox("Output-105797299", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-105797299" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-105797299">
+Testcase is pass<br/>
+</div>
+</td>
+<td></td>
+<td>29</td>
+<td>packagename.AmazonProject.Testcase14_RatingLastOderProduct2@2e377400</td></tr>
+<tr>
+<td title='packagename.AmazonProject.Testcase9_VerifyAddtoCart.VerifyAddtoCart()'><b>VerifyAddtoCart</b><br>Test class: packagename.AmazonProject.Testcase9_VerifyAddtoCart<br>Parameters: 9550361163, swetha@123<br/>
+<a href="#Output-2036435455" onClick='toggleBox("Output-2036435455", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-2036435455" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-2036435455">
+Product added to cart successfully<br/>
+Testcase is pass<br/>
+</div>
+</td>
+<td></td>
+<td>80</td>
+<td>packagename.AmazonProject.Testcase9_VerifyAddtoCart@1e178745</td></tr>
+<tr>
+<td title='packagename.AmazonProject.Testcase10_VerifyUpdateAndRemoveFromCart.VerifyUpdateAndRemoveFromCart()'><b>VerifyUpdateAndRemoveFromCart</b><br>Test class: packagename.AmazonProject.Testcase10_VerifyUpdateAndRemoveFromCart<br>Parameters: 9550361163, swetha@123<br/>
+<a href="#Output-643436692" onClick='toggleBox("Output-643436692", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-643436692" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-643436692">
+Product added to cart<br/>
+Quantity increased<br/>
+Quantity decreased<br/>
+Item removed from cart<br/>
+Testcase is pass<br/>
+</div>
+</td>
+<td></td>
+<td>75</td>
+<td>packagename.AmazonProject.Testcase10_VerifyUpdateAndRemoveFromCart@192c3f1e</td></tr>
+<tr>
+<td title='packagename.AmazonProject.Testcase11_ValidateCompleteCheckoutProcess.ValidateCheckoutProcess()'><b>ValidateCheckoutProcess</b><br>Test class: packagename.AmazonProject.Testcase11_ValidateCompleteCheckoutProcess<br>Parameters: 9550361163, swetha@123<br/>
+<a href="#Output-1697462899" onClick='toggleBox("Output-1697462899", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1697462899" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1697462899">
+Test Completed Successfully<br/>
+Testcase is pass<br/>
+</div>
+</td>
+<td></td>
+<td>85</td>
+<td>packagename.AmazonProject.Testcase11_ValidateCompleteCheckoutProcess@26b3fd41</td></tr>
+</table><p>
+</body>
+</html>

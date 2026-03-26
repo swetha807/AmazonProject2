@@ -4,12 +4,15 @@ import java.io.IOException;
 
 import org.apache.poi.EncryptedDocumentException;
 import org.testng.Reporter;
+import org.testng.annotations.Listeners;
 import org.testng.annotations.Test;
 import org.testng.asserts.SoftAssert;
 
+import packagename.Listeneres.Listenerlogic2;
 import packagename.Utilities.Dataprovider;
 import packagename.Utilities.RetryLogic;
 //2 Verify login is successful with correct email and password.
+@Listeners(Listenerlogic2.class)
 public class Testcase2_Login_Amazon extends BaseClass
 {
 @Test(dataProvider="logindetails",dataProviderClass=Dataprovider.class,retryAnalyzer=RetryLogic.class)

@@ -1,0 +1,194 @@
+<html>
+<head>
+<title>TestNG:  ChromeTest</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>ChromeTest</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>8/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Wed Mar 25 01:42:22 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>304 seconds (304196 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='packagename.AmazonProject.Testcase6_SearchingProduct_withFilters.SearchingProduct_withFilters()'><b>SearchingProduct_withFilters</b><br>Test class: packagename.AmazonProject.Testcase6_SearchingProduct_withFilters<br>Parameters: 9550361163, swetha@123<br/>
+<a href="#Output-168358601" onClick='toggleBox("Output-168358601", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-168358601" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-168358601">
+filters working correctly<br/>
+Testcase is pass<br/>
+</div>
+</td>
+<td></td>
+<td>55</td>
+<td>packagename.AmazonProject.Testcase6_SearchingProduct_withFilters@302552ec</td></tr>
+<tr>
+<td title='packagename.AmazonProject.Testcase1_NewUserRegister.register()'><b>register</b><br>Test class: packagename.AmazonProject.Testcase1_NewUserRegister<br>Parameters: swetha, dhriti@1234<br/>
+<a href="#Output-1630332255" onClick='toggleBox("Output-1630332255", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1630332255" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1630332255">
+User successfully navigated to Sign In page<br/>
+Testcase1_NewUserRegister executed successfully<br/>
+Testcase is pass<br/>
+</div>
+</td>
+<td></td>
+<td>13</td>
+<td>packagename.AmazonProject.Testcase1_NewUserRegister@292b08d6</td></tr>
+<tr>
+<td title='packagename.AmazonProject.Testcase7_VerifyProductDetailPage.VerifyProductDetailPage()'><b>VerifyProductDetailPage</b><br>Test class: packagename.AmazonProject.Testcase7_VerifyProductDetailPage<br>Parameters: 9550361163, swetha@123<br/>
+<a href="#Output-956887037" onClick='toggleBox("Output-956887037", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-956887037" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-956887037">
+Product details are displayed correctly on the detail page <br/>
+Testcase is pass<br/>
+</div>
+</td>
+<td></td>
+<td>37</td>
+<td>packagename.AmazonProject.Testcase7_VerifyProductDetailPage@3d285d7e</td></tr>
+<tr>
+<td title='packagename.AmazonProject.Testcase8_SortingProducts.SortingProducts()'><b>SortingProducts</b><br>Test class: packagename.AmazonProject.Testcase8_SortingProducts<br>Parameters: 9550361163, swetha@123<br/>
+<a href="#Output-26326806" onClick='toggleBox("Output-26326806", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-26326806" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-26326806">
+Products are sorted by price from Low to High successfully<br/>
+Testcase is pass<br/>
+</div>
+</td>
+<td></td>
+<td>30</td>
+<td>packagename.AmazonProject.Testcase8_SortingProducts@40005471</td></tr>
+<tr>
+<td title='packagename.AmazonProject.Testcase2_Login_Amazon.withValidCredentials()'><b>withValidCredentials</b><br>Test class: packagename.AmazonProject.Testcase2_Login_Amazon<br>Parameters: 9550361163, swetha@123<br/>
+<a href="#Output-1974838863" onClick='toggleBox("Output-1974838863", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1974838863" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1974838863">
+Sign In page opened successfully<br/>
+Entering username/email<br/>
+Clicking Continue button<br/>
+Entering password<br/>
+Clicking Sign In button<br/>
+User logged in successfully<br/>
+Testcase is pass<br/>
+</div>
+</td>
+<td></td>
+<td>8</td>
+<td>packagename.AmazonProject.Testcase2_Login_Amazon@4b2bac3f</td></tr>
+<tr>
+<td title='packagename.AmazonProject.Testcase3_Login_invalidcredentials.withInValidCredentials()'><b>withInValidCredentials</b><br>Test class: packagename.AmazonProject.Testcase3_Login_invalidcredentials<br>Parameters: 9550361163, swewth<br/>
+<a href="#Output-230303238" onClick='toggleBox("Output-230303238", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-230303238" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-230303238">
+Clicking Sign In<br/>
+Entering valid mobile/email: 9550361163<br/>
+Clicking Continue<br/>
+Entering invalid password<br/>
+Login failed as expected with invalid credentials<br/>
+Testcase is pass<br/>
+</div>
+</td>
+<td></td>
+<td>17</td>
+<td>packagename.AmazonProject.Testcase3_Login_invalidcredentials@4e08711f</td></tr>
+<tr>
+<td title='packagename.AmazonProject.Testcase5_SearchingProduct.SearchingProduct()'><b>SearchingProduct</b><br>Test class: packagename.AmazonProject.Testcase5_SearchingProduct<br>Parameters: 9550361163, swetha@123<br/>
+<a href="#Output-2089339124" onClick='toggleBox("Output-2089339124", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-2089339124" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-2089339124">
+Search for 'shoe' successful,<br/>
+Testcase is pass<br/>
+</div>
+</td>
+<td></td>
+<td>30</td>
+<td>packagename.AmazonProject.Testcase5_SearchingProduct@26794848</td></tr>
+<tr>
+<td title='packagename.AmazonProject.Testcase4_Edit_Profile.Edit_Profile()'><b>Edit_Profile</b><br>Test class: packagename.AmazonProject.Testcase4_Edit_Profile<br>Parameters: 9550361163, swetha@123<br/>
+<a href="#Output-1443307944" onClick='toggleBox("Output-1443307944", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1443307944" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1443307944">
+Successfully edited profile name<br/>
+Testcase is pass<br/>
+</div>
+</td>
+<td></td>
+<td>20</td>
+<td>packagename.AmazonProject.Testcase4_Edit_Profile@bcec361</td></tr>
+</table><p>
+</body>
+</html>
